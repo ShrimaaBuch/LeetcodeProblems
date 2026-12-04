@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0169-majority-element) |
 | [1207-unique-number-of-occurrences](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/1207-unique-number-of-occurrences) |
@@ -108,6 +109,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0273-integer-to-english-words](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0273-integer-to-english-words) |
 ## Recursion
@@ -127,4 +129,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0002-add-two-numbers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
