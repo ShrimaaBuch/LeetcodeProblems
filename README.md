@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0027-remove-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -101,6 +102,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0004-median-of-two-sorted-arrays) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 ## Dynamic Programming
 |  |
@@ -120,6 +122,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
