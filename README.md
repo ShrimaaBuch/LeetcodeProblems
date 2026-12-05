@@ -83,6 +83,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0283-move-zeroes) |
@@ -107,11 +108,13 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0273-integer-to-english-words](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0273-integer-to-english-words) |
 ## Recursion
@@ -136,4 +139,8 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
