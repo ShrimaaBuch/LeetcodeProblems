@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -118,6 +119,7 @@
 | [0006-zigzag-conversion](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0014-longest-common-prefix) |
 | [0273-integer-to-english-words](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0273-integer-to-english-words) |
 ## Recursion
 |  |
@@ -145,4 +147,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0005-longest-palindromic-substring) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
