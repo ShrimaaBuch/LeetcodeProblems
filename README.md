@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0169-majority-element) |
@@ -39,6 +40,7 @@
 | [0007-reverse-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0204-count-primes) |
 | [0273-integer-to-english-words](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0273-integer-to-english-words) |
 | [0507-perfect-number](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0507-perfect-number) |
