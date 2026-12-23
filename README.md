@@ -41,6 +41,7 @@
 | [0009-palindrome-number](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0204-count-primes) |
 | [0273-integer-to-english-words](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0273-integer-to-english-words) |
 | [0507-perfect-number](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0507-perfect-number) |
@@ -112,6 +113,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0069-sqrtx) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 ## Dynamic Programming
 |  |
@@ -200,4 +202,8 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
