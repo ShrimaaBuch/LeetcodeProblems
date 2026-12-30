@@ -203,14 +203,17 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0110-balanced-binary-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0110-balanced-binary-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0110-balanced-binary-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 ## Newton's Method
 |  |
 | ------- |
