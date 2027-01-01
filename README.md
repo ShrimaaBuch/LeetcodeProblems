@@ -203,16 +203,19 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0100-same-tree) |
 | [0110-balanced-binary-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0110-balanced-binary-tree) |
 ## Newton's Method
 |  |
@@ -230,4 +233,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0023-merge-k-sorted-lists) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
