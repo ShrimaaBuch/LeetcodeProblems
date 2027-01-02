@@ -13,6 +13,7 @@
 | [0066-plus-one](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0283-move-zeroes) |
@@ -237,4 +238,8 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0100-same-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/ShrimaaBuch/LeetcodeProblems/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
